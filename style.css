@@ -1,0 +1,244 @@
+
+/*START OF HOME PAGE CSS*/
+html, body 
+{
+    font-family: 'Gill Sans', serif;
+}
+
+/* navbar */
+.navbar 
+{
+    background-color: #9884BE; 
+}
+.navbar-brand img 
+{
+    height: 50px;
+}
+.nav-link 
+{
+    color: white !important;
+    font-weight: 500;
+}
+
+/* hero image */
+.hero-img
+{
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+/* section headers */
+.section-title 
+{
+    font-size: 1.7rem;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #0084C1;
+}
+
+/* gallery carousel */
+.gallery-img 
+{
+    height: 350px;
+    object-fit: cover;
+}
+.gallery-more
+{
+    text-decoration: none;
+    color: #EF5595;
+    font-weight: 500;
+}
+
+/* upcoming events */
+.event-card 
+{
+    border-left: 4px solid #ED70A5;
+    padding-left: 12px;
+}
+
+.view-events-btn 
+{
+    background-color: #0084C1 !important;
+    border: none !important;
+}
+
+/* news section */
+.news-list 
+{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.news-img 
+{
+    width: 275px;
+    height: 150px;
+    object-fit: cover;
+}
+.news-title 
+{
+    font-weight: 600;
+    font-size: 1.15rem;   
+    margin-bottom: 2px;
+}
+
+/* footer */
+footer 
+{
+    background-color:#9884BE; 
+    color: white;
+    padding: 40px 0;
+}
+.footer-heading
+{
+    font-weight: 600;
+}
+.footer-brand
+{
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.footer-logo
+{
+    height: 60px;
+}
+footer a
+{
+    color: white;
+    text-decoration: none;
+}
+.footer-tagline 
+{
+    font-size: 0.9rem;
+    margin-top: -5px;
+    max-width: 280px;
+    line-height: 1.3;
+}
+.footer-heading 
+{
+    font-weight: 600;
+    font-size: 1.1rem;   
+    margin-bottom: 10px;
+}
+.facebook-icon
+{
+    width: 30px;
+    margin-top: 10px;
+}
+/*END OF HOME PAGE CSS*/
+
+
+
+
+
+/* START OF EVENTS PAGE CSS*/
+
+h1 {
+    text-align: center;
+    color: #0084c1; 
+    padding: 10px;
+} 
+
+.events-header {
+    padding: 20px;
+    text-align: center;
+    color: #0084c1; 
+}
+
+.upcoming-cap {
+    text-align: center;
+}
+
+.opening-text {
+    font-size: 18px;
+    text-align: center;
+}
+
+.purple-body {
+    background-color: rgb(152, 132, 190, 0.34);  
+}
+
+.btn {
+    color: white; 
+    /*display: flex; */
+    justify-content: center;
+    background:#0084C1; 
+    border-color:#0084C1;
+    justify-content: center;
+}
+
+h5 > p {
+    text-align: left;
+}
+
+a {
+    color: #ef5595; 
+    font-size: 0.95rem;;
+}
+
+.card {
+    margin: 10px;
+}
+
+.card-text {
+    text-align: left;
+}
+
+/* upcoming events card */ 
+.upcoming {
+    text-align: left;
+}
+
+span {
+    font-size: small;
+}
+
+.events-card { 
+    border:0; 
+    border-radius:12px; 
+    overflow:hidden; 
+}
+.event-card .ratio > img { 
+    width:100%; 
+    height:100%; 
+    object-fit:cover; 
+}
+  
+.text-pink { 
+    color:#EF5595; 
+}
+
+.btn-aeu {
+    background:#0084C1; 
+    border-color:#0084C1; 
+    color: white;
+}
+
+.btn-aeu:hover, .load-btn:hover { 
+    background:#0072a8; 
+    border-color:#0072a8; 
+}
+
+/*end of upcoming events card*/
+
+.badge.text-bg-danger { 
+    background-color:#EF5595 !important; 
+    color:#fff; 
+}
+
+.past-header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr; 
+    align-items: center;
+    gap: .75rem;
+}
+
+
+/*END OF EVENT PAGE CSS*/
+
+
+
+
